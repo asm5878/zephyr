@@ -9,13 +9,12 @@
 		cpu0: cpu@0 {
 			cpu-power-states = <&stop0 &stop1 &standby>;
 		};
-
-		power-states {
-			standby: state2 {
-				exit-latency-us = <500>;
-			};
-		};
 	};
+};
+
+&pwr {
+	standby-exit-latency-profiling;
+	standby-exit-latency-initial-us = <1500>;
 };
 
 /*
